@@ -89,4 +89,7 @@ Gracias por participar
 
 
 
+
+![Encuesta](https://user-images.githubusercontent.com/125857013/220051210-73624cae-9c82-41f6-9c47-e21d76c92ddd.png)
+
 ![racing](https://user-images.githubusercontent.com/125857013/220048414-072a9afc-b8e8-44d5-8446-7970fbf6f022.png)
