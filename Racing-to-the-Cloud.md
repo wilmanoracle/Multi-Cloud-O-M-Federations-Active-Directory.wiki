@@ -3,11 +3,11 @@ Welcome to the Multi-Cloud-O&M-Federations-Active-Directory wiki!
 ![image](https://user-images.githubusercontent.com/125857013/220032857-50f8f4e1-425d-4e8a-ad02-68aca14a1143.png)
 
 ### ### ### TALLER Observability & Management
-1. Ingrese a su tenant en la url https://cloud.oracle.com/
+1. Ingrese a su tenant en la siguiente url: https://cloud.oracle.com/
 
 2. Dirigase a Observability & Management
 
-3.Configure  alarma de umbral para detectar instancias informáticas que funcionen con umbrales no óptimos
+3. Configure  alarma de umbral para detectar instancias informáticas que funcionen con umbrales no óptimos
 
 3.1 Abra el menú de navegación y haga clic en Observación y gestión.
 
